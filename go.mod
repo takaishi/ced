@@ -1,8 +1,6 @@
 module github.com/takaishi/ced
 
-go 1.21.0
-
-toolchain go1.24.5
+go 1.25.0
 
 require (
 	github.com/alecthomas/kong v0.9.0
@@ -10,4 +8,4 @@ require (
 	github.com/mitchellh/go-homedir v1.1.0
 )
 
-require golang.org/x/text v0.21.0 // indirect
+require golang.org/x/text v0.39.0 // indirect
